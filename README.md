@@ -33,6 +33,11 @@ Add-on cars work too. My Plates finds them by itself.
 
 **Your own plates:** close the game and PitCrew, open MyPlates.exe again, pick a car, change its plate and press **Save my plates**.
 
+## The Update button
+Press **Update** in My Plates to open this page and see what's new. If there is a "My Plates update", download it, leave it zipped and press **Add**. The new plates are then in your list, and you don't have to make or import the mod again.
+
+My Plates itself never goes online, and it only adds update files made by DeathSocietyTEAM.
+
 ## Good to know
 - **Offline mode only.** Turn off all your mods before you go online.
 - **Do you own cars from a car mod?** Never start the game without that car mod, or those cars can lose parts or disappear from your save.
@@ -43,7 +48,7 @@ Add-on cars work too. My Plates finds them by itself.
 - Please share this page, not the files the app makes. Those contain pictures from the game.
 
 ## Virus scanners
-1 of 65 scanners on VirusTotal flags the download (Bkav Pro): [see the result](https://www.virustotal.com/gui/file/d184fe045043803731827954160d1bccdb032bb41300c831e67d6afcd40c5025). It is probably a false alarm. MyPlates.exe is a Python program packed with PyInstaller and it isn't signed, and that can set off scanners. Windows may also warn you about an unknown app.
+1 of 65 scanners on VirusTotal flagged version 1.0.0 (Bkav Pro): [see the result](https://www.virustotal.com/gui/file/d184fe045043803731827954160d1bccdb032bb41300c831e67d6afcd40c5025). It is probably a false alarm. Version 1.1.0 has not been scanned there yet. MyPlates.exe is a Python program packed with PyInstaller and it isn't signed, and that can set off scanners. Windows may also warn you about an unknown app.
 
 Nexus Mods is still checking the file. If you prefer, wait for that. The full source code is in the release, with build steps.
 
@@ -55,7 +60,7 @@ The Crew 2 and everything in it belongs to Ubisoft. This is a fan mod, not made 
 
 PitCrew by Telonof is needed to install this mod. It is not included. Thanks to PitCrew also for its list of game file names.
 
-The app uses these free, open-source parts: Python (with OpenSSL and Expat), Tcl/Tk, NumPy, SciPy, Pillow, etcpak, Brotli, archspec, psutil, PyInstaller and the Noto Sans CJK font. Their licence texts are in the "licences" folder of the download; the one for Expat will be added in the next version.
+The app uses these free, open-source parts: Python (with OpenSSL and Expat), Tcl/Tk, NumPy, SciPy, Pillow, etcpak, Brotli, archspec, psutil, PyInstaller and the Noto Sans CJK font. Their licence texts are in the "licences" folder of the download.
 
 ## Licence
 Free to download and use, for personal use only. Please don't re-upload this mod, sell it, or share the files the app makes. Want to use parts of it in your own mod? Ask first. Screenshots and videos are welcome. The open-source parts keep their own licences. Use it at your own risk.

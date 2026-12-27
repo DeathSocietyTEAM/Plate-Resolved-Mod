@@ -34,9 +34,17 @@ Add-on cars work too. My Plates finds them by itself.
 **Your own plates:** close the game and PitCrew, open MyPlates.exe again, pick a car, change its plate and press **Save my plates**.
 
 ## The Update button
-Press **Update** in My Plates to open this page and see what's new. If there is a "My Plates update", download it, leave it zipped and press **Add**. The new plates are then in your list, and you don't have to make or import the mod again.
+My Plates tells you when there is something new:
 
-My Plates itself never goes online, and it only adds update files made by DeathSocietyTEAM.
+- **Up to date:** you have the newest version.
+- **Update to ...:** one press downloads the new version, puts it in place and opens My Plates again. Your plates and settings stay. If the new version doesn't start, your old one comes back.
+- **Check for updates:** it couldn't look, or you turned the check off.
+
+**What goes over the internet:** when My Plates opens, it asks this GitHub page once which version is the newest. It only downloads when you press the button, and only from here. It sends nothing about you, your cars or your PC. Like any web page you open, GitHub sees your internet address. You can turn the check off under **What's new** in the app.
+
+My Plates only installs updates signed by DeathSocietyTEAM.
+
+**You have 1.0.0 or 1.1.0?** Unpack the new zip over your old folder once and replace the files. After that, the button does it for you.
 
 ## Good to know
 - **Offline mode only.** Turn off all your mods before you go online.
@@ -48,7 +56,7 @@ My Plates itself never goes online, and it only adds update files made by DeathS
 - Please share this page, not the files the app makes. Those contain pictures from the game.
 
 ## Virus scanners
-1 of 65 scanners on VirusTotal flagged version 1.0.0 (Bkav Pro): [see the result](https://www.virustotal.com/gui/file/d184fe045043803731827954160d1bccdb032bb41300c831e67d6afcd40c5025). It is probably a false alarm. Version 1.1.0 has not been scanned there yet. MyPlates.exe is a Python program packed with PyInstaller and it isn't signed, and that can set off scanners. Windows may also warn you about an unknown app.
+1 of 65 scanners on VirusTotal flagged version 1.0.0 (Bkav Pro): [see the result](https://www.virustotal.com/gui/file/d184fe045043803731827954160d1bccdb032bb41300c831e67d6afcd40c5025). It is probably a false alarm. Version 1.2.0 has not been scanned there yet. MyPlates.exe is a Python program packed with PyInstaller, it has no Windows code signature, and it can replace itself with a newer version. All of that can set off scanners. Windows may also warn you about an unknown app.
 
 Nexus Mods is still checking the file. If you prefer, wait for that. The full source code is in the release, with build steps.
 
